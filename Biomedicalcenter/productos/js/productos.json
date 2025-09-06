@@ -1,0 +1,72 @@
+[
+    {
+        "id": "collar-01",
+        "titulo": "Acetaminofen",
+        "imagen": "/img/acetaminofen.jpg",
+        "categoria": {
+            "nombre": "Medicamentos",
+            "id": "collares"
+        },
+        "precio": 3000
+    },
+    {
+        "id": "collar-02",
+        "titulo": "Paracetamol",
+        "imagen": "/img/paracetamol.jpg",
+        "categoria": {
+            "nombre": "Medicamentos",
+            "id": "collares"
+        },
+        "precio": 3200
+    },
+    {
+        "id": "collar-03",
+        "titulo": "Tarrito Rojo",
+        "imagen": "/img/tarrito.jpg",
+        "categoria": {
+            "nombre": "Medicamentos",
+            "id": "collares"
+        },
+        "precio": 12000
+    },
+    {
+        "id": "collar-04",
+        "titulo": "Vitamina C",
+        "imagen": "/img/vitaminac.webp",
+        "categoria": {
+            "nombre": "Medicamentos",
+            "id": "collares"
+        },
+        "precio": 10000
+    },
+    {
+        "id": "pulsera-01",
+        "titulo": "Creatina",
+        "imagen": "/img/creatina.jpg",
+        "categoria": {
+            "nombre": "Suplementos",
+            "id": "pulseras"
+        },
+        "precio": 150000
+    },
+    {
+        "id": "arete-01",
+        "titulo": "Monster azul",
+        "imagen": "/img/monsteraz.webp",
+        "categoria": {
+            "nombre": "Bebidas",
+            "id": "aretes"
+        },
+        "precio": 8100
+    },
+    {
+        "id": "arete-02",
+        "titulo": "Red Bull",
+        "imagen": "/img/redbull.webp",
+        "categoria": {
+            "nombre": "Bebidas",
+            "id": "aretes"
+        },
+        "precio": 9000
+    }
+]
